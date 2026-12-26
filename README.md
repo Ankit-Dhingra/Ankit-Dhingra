@@ -1,41 +1,45 @@
-[![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)](https://ankitdhingra.netlify.app)
-<h1 align="center">Hi 👋, I'm Ankit Dhingra</h1>
-<h3 align="center">Showcasing my journey as a full stack developer.</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+<a href="https://ankitdhingra.in"><img src="images/header.jpg" width="100%" alt="Ankit Dhingra, full stack developer. Built by me. Live right now. ankitdhingra.in" /></a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ankit-dhingra&label=Profile%20views&color=0e75b6&style=flat" alt="ankit-dhingra" /> </p>
+### Hi, I'm Ankit.
 
-- 🔭 Currently working on **Generative AI Projects**  
-- 🌱 Learning **Generative & Agentic AI** to enhance my development skills  
-- 💻 Explore all my projects here: [**Portfolio**](https://ankitdhingra.netlify.app/)  
-- 💬 Ask me about **Full Stack Development**, **JavaScript**, or **AI Integration**  
-- 📫 How to reach me **ankitdhingra1909@gmail.com**
-- 📄 Know about my experiences [**Resume**](https://drive.google.com/file/d/1iKt9kYyXbcYhyxzg8ff_zmAU7RvIluuO/view?usp=sharing)
+I'm a full stack developer with 2+ years of experience building web applications with React, Node.js and TypeScript.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ankit-dhingra-5620ba2b0/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ankit-dhingra-5620ba2b0/" height="30" width="40" /></a>
-</p>
+At Taxmann, I reduced free trial abuse by 80%, built live admin dashboards with Redis and WebSockets, and designed a central secrets system for 20+ backend services on AWS. I build AI features too, from embeddings and vector search to a complete RAG pipeline.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
+### Projects you can open
 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>&nbsp;&nbsp;
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
-</p>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://dycstudio.in"><img src="images/dyc-studio.png" width="100%" alt="DYC Studio home page" /></a>
+      <h4><a href="https://dycstudio.in">DYC Studio</a></h4>
+      <p>Turns a topic into a finished video with script, voice and visuals. Has payments, credits and an admin panel, and renders videos on AWS Lambda.</p>
+      <p><sub>React, Node.js, TypeScript, MongoDB, AWS</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://devmatch.online"><img src="images/devmatch.png" width="100%" alt="DevMatch home page" /></a>
+      <h4><a href="https://devmatch.online">DevMatch</a></h4>
+      <p>Suggests developers to work with by shared skills and goals. Has real-time chat, Google sign-in and paid plans.</p>
+      <p><sub>React, Redux, Node.js, MongoDB, WebSockets</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://pdf-mind-web.vercel.app"><img src="images/pdfmind.png" width="100%" alt="PDFMind answering a question about a PDF" /></a>
+      <h4><a href="https://pdf-mind-web.vercel.app">PDFMind</a></h4>
+      <p>Upload a PDF and ask it questions. Answers come from your own file, stream in live and remember the chat.</p>
+      <p><sub>LangChain JS, OpenAI, Pinecone, RAG</sub></p>
+    </td>
+  </tr>
+</table>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ankit-dhingra&show_icons=true&locale=en&layout=compact" alt="ankit-dhingra" /></p>
+### What I work with
+
+**Languages:** JavaScript, TypeScript, Python<br />
+**Frontend:** React, Next.js, Redux, Tailwind CSS<br />
+**Backend:** Node.js, Express, REST APIs, WebSockets<br />
+**Databases:** MongoDB, PostgreSQL, MySQL, Redis<br />
+**Cloud:** AWS (EC2, S3, Lambda, Secrets Manager), Docker, Nginx<br />
+**AI:** RAG, vector search, LLM APIs, LangChain JS
+
+### Say hello
+
+[Portfolio](https://ankitdhingra.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ankit-dhingra02) &nbsp;·&nbsp; [Resume](https://ankitdhingra.in/Ankit_Dhingra_Full_Stack_Developer.pdf) &nbsp;·&nbsp; [hello@ankitdhingra.in](mailto:hello@ankitdhingra.in)
