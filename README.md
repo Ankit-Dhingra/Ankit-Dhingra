@@ -4,7 +4,7 @@
 
 I'm a full stack developer with 2+ years of experience building web applications with React, Node.js and TypeScript.
 
-At Taxmann, I reduced free trial abuse by 80%, built live admin dashboards with Redis and WebSockets, and designed a central secrets system for 20+ backend services on AWS. I build AI features too, from embeddings and vector search to a complete RAG pipeline.
+At Taxmann, I reduced free trial abuse by 80%, built responsive React interfaces and live admin dashboards with Redis and WebSockets, and designed a central secrets system for 20+ backend services on AWS. I build AI features too, from embeddings, vector search and document summaries for legal research to a complete RAG pipeline that answers questions from PDFs.
 
 ### Projects you can open
 
